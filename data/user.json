@@ -1,0 +1,26 @@
+[
+    {
+        "username": "user1",
+        "password": "MyPassw0rd",
+        "permission": "Super User",
+        "role": "super"
+    },
+    {
+        "username": "x-physician1",
+        "password": "MyPassw0rd",
+        "permission": "Physician",
+        "role": "physician"
+    },
+    {
+        "username": "x-physician2",
+        "password": "MyPassw0rd",
+        "permission": "Physician",
+        "role": "physician"
+    },
+    {
+        "username": "x-physician3",
+        "password": "MyPassw0rd",
+        "permission": "Physician",
+        "role": "physician"
+    }
+]

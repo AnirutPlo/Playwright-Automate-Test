@@ -1,0 +1,15 @@
+testCaseId,testCaseName,stepNo,action,target,value
+TC-03,Select OPD App dynamically,1,navigate,,CORTEX_URL
+TC-03,Select OPD App dynamically,2,login,user1,MyPassw0rd
+TC-03,Select OPD App dynamically,3,screenshot,,after-login-dynamic
+TC-03,Select OPD App dynamically,4,click_app,ผู้ป่วยนอก,https://cortex.srbrhospital.com/cortex/
+TC-03,Select OPD App dynamically,5,screenshot,,app-selected-OPD-dynamic
+TC-03,Select OPD App dynamically,6,expect_url,/\/cortex\/(?!apps\/?$)/,
+TC-04,Click Medical Record Button dynamically,1,navigate,,CORTEX_URL
+TC-04,Click Medical Record Button dynamically,2,login,user1,MyPassw0rd
+TC-04,Click Medical Record Button dynamically,3,click_button,ระเบียน,
+TC-04,Click Medical Record Button dynamically,4,screenshot,,after-click-เวชระเบียน-dynamic
+TC-05,Click Outpatient Button dynamically,1,navigate,,CORTEX_URL
+TC-05,Click Outpatient Button dynamically,2,login,user1,MyPassw0rd
+TC-05,Click Outpatient Button dynamically,3,click_button,ผู้ป่วยนอก,
+TC-05,Click Outpatient Button dynamically,4,screenshot,,after-click-ผู้ป่วยนอก-dynamic
